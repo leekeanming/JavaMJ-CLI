@@ -1,0 +1,23 @@
+[
+    {
+        "date": "2025-12-30",
+        "notes": "",
+        "mood": "happy",
+        "tags": []
+    },
+    {
+        "date": "2025-12-31",
+        "notes": "Had a productive day",
+        "mood": "happy",
+        "tags": [
+            "work",
+            "study"
+        ]
+    },
+    {
+        "date": "2026-01-01",
+        "notes": "Started 2026 strong",
+        "mood": "excited",
+        "tags": ["newyear"]
+    }
+]
